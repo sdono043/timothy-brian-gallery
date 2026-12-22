@@ -299,7 +299,7 @@
 <section class="gallery" id="gallery">
   <p class="section-label">Selected Work</p>
   <h2 class="section-title">The Collection</h2>
-  <p class="section-sub">Eight original pressed botanical compositions — each piece unique, each one a study in stillness.</p>
+  <p class="section-sub">Twelve original pressed botanical compositions — each piece unique, each one a study in stillness.</p>
   <div class="gallery-grid">
     <div class="gallery-item"><div class="gallery-thumb"><img src="images/daffodil.jpg" alt="Golden Daffodil"><div class="gallery-overlay"><div class="gallery-overlay-text">Golden Daffodil</div></div></div><div class="gallery-caption"><h3>Golden Daffodil</h3><p>Pressed narcissus</p></div></div>
     <div class="gallery-item"><div class="gallery-thumb"><img src="images/hellebore.jpg" alt="Dried Hellebore"><div class="gallery-overlay"><div class="gallery-overlay-text">Dried Hellebore</div></div></div><div class="gallery-caption"><h3>Dried Hellebore</h3><p>Preserved winter rose</p></div></div>
@@ -309,6 +309,10 @@
     <div class="gallery-item"><div class="gallery-thumb"><img src="images/violet-zinnia.jpg" alt="Violet Zinnia"><div class="gallery-overlay"><div class="gallery-overlay-text">Violet Zinnia</div></div></div><div class="gallery-caption"><h3>Violet Zinnia</h3><p>Pressed zinnia, deep purple</p></div></div>
     <div class="gallery-item"><div class="gallery-thumb"><img src="images/chrysanthemum.jpg" alt="Dusty Chrysanthemum"><div class="gallery-overlay"><div class="gallery-overlay-text">Dusty Chrysanthemum</div></div></div><div class="gallery-caption"><h3>Dusty Chrysanthemum</h3><p>Pressed daisy, warm rose-brown</p></div></div>
     <div class="gallery-item"><div class="gallery-thumb"><img src="images/citrus-study-1.jpg" alt="Citrus Study No. 1"><div class="gallery-overlay"><div class="gallery-overlay-text">Citrus Study No. 1</div></div></div><div class="gallery-caption"><h3>Citrus Study No. 1</h3><p>Pressed orange on stem</p></div></div>
+    <div class="gallery-item"><div class="gallery-thumb"><img src="images/blush-alstroemeria.jpg" alt="Blush Alstroemeria"><div class="gallery-overlay"><div class="gallery-overlay-text">Blush Alstroemeria</div></div></div><div class="gallery-caption"><h3>Blush Alstroemeria</h3><p>Pressed Peruvian lily, translucent pink</p></div></div>
+    <div class="gallery-item"><div class="gallery-thumb"><img src="images/little-amber-bloom.jpg" alt="Little Amber Bloom"><div class="gallery-overlay"><div class="gallery-overlay-text">Little Amber Bloom</div></div></div><div class="gallery-caption"><h3>Little Amber Bloom</h3><p>Miniature pressed flower on stem</p></div></div>
+    <div class="gallery-item"><div class="gallery-thumb"><img src="images/hydrangea-cluster.jpg" alt="Hydrangea Cluster"><div class="gallery-overlay"><div class="gallery-overlay-text">Hydrangea Cluster</div></div></div><div class="gallery-caption"><h3>Hydrangea Cluster</h3><p>Four pressed blooms, mauve and blue</p></div></div>
+    <div class="gallery-item"><div class="gallery-thumb"><img src="images/violet-orchid.jpg" alt="Violet Orchid"><div class="gallery-overlay"><div class="gallery-overlay-text">Violet Orchid</div></div></div><div class="gallery-caption"><h3>Violet Orchid</h3><p>Pressed orchid, purple and gold</p></div></div>
   </div>
 </section>
 
@@ -367,6 +371,30 @@
       <div class="shop-row"><span class="shop-price">$68</span><button class="btn-cart" onclick="addToCart(this,'Citrus Study No. 1','5×7 framed · dried orange on stem',68,'images/citrus-study-1.jpg')">Add to cart</button></div></div>
     </div>
 
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/blush-alstroemeria.jpg" alt="Blush Alstroemeria"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Blush Alstroemeria</h3><p>5×7 framed · pressed Peruvian lily, translucent pink</p>
+      <div class="shop-row"><span class="shop-price">$68</span><button class="btn-cart" onclick="addToCart(this,'Blush Alstroemeria','5×7 framed · pressed Peruvian lily',68,'images/blush-alstroemeria.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/little-amber-bloom.jpg" alt="Little Amber Bloom"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Little Amber Bloom</h3><p>3×4 framed · miniature pressed flower on stem</p>
+      <div class="shop-row"><span class="shop-price">$42</span><button class="btn-cart" onclick="addToCart(this,'Little Amber Bloom','3×4 framed · miniature pressed flower',42,'images/little-amber-bloom.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/hydrangea-cluster.jpg" alt="Hydrangea Cluster"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Hydrangea Cluster</h3><p>5×7 framed · four pressed blooms, mauve and blue</p>
+      <div class="shop-row"><span class="shop-price">$70</span><button class="btn-cart" onclick="addToCart(this,'Hydrangea Cluster','5×7 framed · four pressed hydrangea blooms',70,'images/hydrangea-cluster.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/violet-orchid.jpg" alt="Violet Orchid"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Violet Orchid</h3><p>5×7 framed · pressed orchid, purple and gold</p>
+      <div class="shop-row"><span class="shop-price">$74</span><button class="btn-cart" onclick="addToCart(this,'Violet Orchid','5×7 framed · pressed orchid',74,'images/violet-orchid.jpg')">Add to cart</button></div></div>
+    </div>
+
   </div>
 </section>
 
@@ -391,6 +419,8 @@
 <script>
   // Cart state — one-of-a-kind pieces, max 1 per item
   const cart = [];
+  // Held here because the element leaves the page whenever the cart has items
+  const emptyEl = document.getElementById('cartEmpty');
 
   function addToCart(btn, name, desc, price, img) {
     if (cart.find(i => i.name === name)) return;
@@ -423,7 +453,6 @@
     countEl.classList.toggle('visible', count > 0);
 
     const itemsEl = document.getElementById('cartItems');
-    const emptyEl = document.getElementById('cartEmpty');
     const footerEl = document.getElementById('cartFooter');
 
     // Clear all existing items first
@@ -443,115 +472,13 @@
           <div class="cart-item-info">
             <div class="cart-item-name">${item.name}</div>
             <div class="cart-item-desc">${item.desc}</div>
-            <div class="cart-item-price">${item.price}</div>
+            <div class="cart-item-price">$${item.price}</div>
             <button class="cart-item-remove" onclick="removeFromCart('${item.name.replace(/'/g,"\\'")}')">Remove</button>
           </div>`;
         itemsEl.appendChild(el);
       });
       const total = cart.reduce((s, i) => s + i.price, 0);
-      document.getElementById('cartTotal').textContent = '
-  }
-
-  function openCart() {
-    document.getElementById('cartDrawer').classList.add('open');
-    document.getElementById('cartOverlay').classList.add('open');
-    document.body.style.overflow = 'hidden';
-    showCart();
-  }
-
-  function closeCart() {
-    document.getElementById('cartDrawer').classList.remove('open');
-    document.getElementById('cartOverlay').classList.remove('open');
-    document.body.style.overflow = '';
-  }
-
-  function showCart() {
-    document.getElementById('cartActions').style.display = 'block';
-    document.getElementById('checkoutForm').classList.remove('visible');
-    document.getElementById('orderSuccess').classList.remove('visible');
-  }
-
-  function showCheckout() {
-    document.getElementById('cartActions').style.display = 'none';
-    document.getElementById('checkoutForm').classList.add('visible');
-  }
-
-  async function submitOrder() {
-    const name    = document.getElementById('co-name').value.trim();
-    const email   = document.getElementById('co-email').value.trim();
-    const phone   = document.getElementById('co-phone').value.trim();
-    const addr1   = document.getElementById('co-addr1').value.trim();
-    const addr2   = document.getElementById('co-addr2').value.trim();
-    const city    = document.getElementById('co-city').value.trim();
-    const state   = document.getElementById('co-state').value.trim();
-    const zip     = document.getElementById('co-zip').value.trim();
-    const country = document.getElementById('co-country').value.trim();
-    const notes   = document.getElementById('co-notes').value.trim();
-
-    if (!name || !email || !addr1 || !city || !state || !zip) {
-      alert('Please fill in all required fields.');
-      return;
-    }
-
-    const itemList = cart.map(i => `• ${i.name} — $${i.price}`).join('\n');
-    const total = cart.reduce((s, i) => s + i.price, 0);
-
-    const orderSummary = `
-NEW ORDER — Timothy Brian Gallery
-===================================
-Customer: ${name}
-Email: ${email}
-Phone: ${phone || 'Not provided'}
-
-SHIP TO:
-${addr1}${addr2 ? '\n' + addr2 : ''}
-${city}, ${state} ${zip}
-${country}
-
-ITEMS:
-${itemList}
-
-ORDER TOTAL: $${total}
-
-Notes: ${notes || 'None'}
-===================================
-    `.trim();
-
-    try {
-      const res = await fetch('https://formspree.io/f/mojbnenl', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({
-          name, email,
-          subject: `New Order from ${name} — $${total}`,
-          message: orderSummary
-        })
-      });
-
-      if (res.ok) {
-        // Clear cart
-        cart.length = 0;
-        document.querySelectorAll('.btn-cart.added').forEach(b => {
-          b.textContent = 'Add to cart';
-          b.classList.remove('added');
-          b.disabled = false;
-        });
-        updateCartUI();
-        document.getElementById('checkoutForm').classList.remove('visible');
-        document.getElementById('cartActions').style.display = 'none';
-        document.getElementById('orderSuccess').classList.add('visible');
-        document.getElementById('cartFooter').style.display = 'block';
-      } else {
-        alert('Something went wrong. Please try again or email directly.');
-      }
-    } catch(e) {
-      alert('Network error. Please try again.');
-    }
-  }
-</script>
-</body>
-</html>
- + total;
+      document.getElementById('cartTotal').textContent = '$' + total;
     }
   }
 
