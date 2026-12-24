@@ -133,7 +133,11 @@
 
   /* SHOP */
   .shop{background:var(--cream)}
-  .shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.5rem}
+  .shop-group+.shop-group{margin-top:4.5rem}
+  .shop-group{scroll-margin-top:90px}
+  .shop-group-title{font-family:'Playfair Display',serif;font-weight:500;font-size:1.5rem;color:var(--forest);margin-bottom:0.4rem}
+  .shop-group-sub{font-size:0.9rem;color:var(--dust);line-height:1.7;margin-bottom:1.6rem}
+  .shop-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
   .shop-card{background:var(--warm-white);border:1px solid rgba(107,76,42,0.1);transition:box-shadow 0.3s,transform 0.3s}
   .shop-card:hover{box-shadow:0 8px 32px rgba(107,76,42,0.14);transform:translateY(-3px)}
   .shop-img{width:100%;aspect-ratio:1;background:var(--paper);overflow:hidden;border-bottom:1px solid rgba(107,76,42,0.08)}
@@ -289,7 +293,7 @@
     <p class="section-label">The Artist</p>
     <div class="about-quote">"I find beauty in what others overlook — petals past their peak, seeds gone to husk, stems turned to silk."</div>
     <div class="divider"></div>
-    <p class="about-body">Timothy Brian is a self-proclaimed artist working from Richmond, Virginia, where he collects, presses, and arranges dried botanicals into framed compositions. Each piece is made entirely by hand using foraged and cultivated plant material — flowers, citrus, leaves, and seed pods preserved at their most expressive.</p>
+    <p class="about-body">Timothy Brian is a self-proclaimed artist working from Richmond, Virginia, where he collects, presses, and arranges dried botanicals into one-of-a-kind compositions. Each piece is made entirely by hand using foraged and cultivated plant material — flowers, citrus, leaves, and seed pods preserved at their most expressive.</p>
   </div>
   <div class="about-visual">
     <div class="about-card"><div class="about-card-num">100%</div><div class="about-card-label">Natural materials</div></div>
@@ -324,80 +328,92 @@
   <p class="section-label">Available Pieces</p>
   <h2 class="section-title">Shop the Studio</h2>
   <p class="section-sub">Every piece is original and one of a kind. Once it's gone, it's gone — just like the season it came from.</p>
+  <div class="shop-group" id="originals">
+  <h3 class="shop-group-title">Originals</h3>
+  <p class="shop-group-sub">Our most striking botanicals, chosen as art to keep. Sold unframed, ready for a frame of your own.</p>
   <div class="shop-grid">
 
     <div class="shop-card">
-      <div class="shop-img"><img src="images/daffodil.jpg" alt="Golden Daffodil"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Golden Daffodil</h3><p>5×7 framed · pressed narcissus on archival paper</p>
-      <div class="shop-row"><span class="shop-price">$58</span><button class="btn-cart" onclick="addToCart(this,'Golden Daffodil','5×7 framed · pressed narcissus',58,'images/daffodil.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/hellebore.jpg" alt="Dried Hellebore"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Dried Hellebore</h3><p>5×7 framed · preserved winter rose, gold tones</p>
-      <div class="shop-row"><span class="shop-price">$65</span><button class="btn-cart" onclick="addToCart(this,'Dried Hellebore','5×7 framed · preserved winter rose',65,'images/hellebore.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/celosia-plume.jpg" alt="Celosia Plume"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Celosia Plume</h3><p>4×6 framed · dried cockscomb, vivid magenta</p>
-      <div class="shop-row"><span class="shop-price">$48</span><button class="btn-cart" onclick="addToCart(this,'Celosia Plume','4×6 framed · dried cockscomb',48,'images/celosia-plume.jpg')">Add to cart</button></div></div>
+      <div class="shop-img"><img src="images/violet-orchid.jpg" alt="Violet Orchid"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Violet Orchid</h3><p>5×7 original, unframed · pressed orchid, purple and gold</p>
+      <div class="shop-row"><span class="shop-price">$34</span><button class="btn-cart" onclick="addToCart(this,'Violet Orchid','5×7 original, unframed · pressed orchid, purple and gold',34,'images/violet-orchid.jpg')">Add to cart</button></div></div>
     </div>
 
     <div class="shop-card">
       <div class="shop-img"><img src="images/purple-dianthus.jpg" alt="Purple Dianthus"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Purple Dianthus</h3><p>5×7 framed · pressed on stem with leaves</p>
-      <div class="shop-row"><span class="shop-price">$72</span><button class="btn-cart" onclick="addToCart(this,'Purple Dianthus','5×7 framed · pressed on stem',72,'images/purple-dianthus.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/buttercup.jpg" alt="Tiny Buttercup"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Tiny Buttercup</h3><p>3×4 framed · miniature pressed ranunculus</p>
-      <div class="shop-row"><span class="shop-price">$38</span><button class="btn-cart" onclick="addToCart(this,'Tiny Buttercup','3×4 framed · miniature pressed ranunculus',38,'images/buttercup.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/violet-zinnia.jpg" alt="Violet Zinnia"></div>
-      <div class="shop-info"><span class="shop-badge sold">Sold Out</span><h3>Violet Zinnia</h3><p>5×7 framed · pressed zinnia, deep purple</p>
-      <div class="shop-row"><span class="shop-price">$62</span><button class="btn-cart" disabled>Sold out</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/chrysanthemum.jpg" alt="Dusty Chrysanthemum"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Dusty Chrysanthemum</h3><p>5×7 framed · pressed daisy, warm rose-brown</p>
-      <div class="shop-row"><span class="shop-price">$60</span><button class="btn-cart" onclick="addToCart(this,'Dusty Chrysanthemum','5×7 framed · pressed daisy',60,'images/chrysanthemum.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/citrus-study-1.jpg" alt="Citrus Study No. 1"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Citrus Study No. 1</h3><p>5×7 framed · dried orange on stem, archival paper</p>
-      <div class="shop-row"><span class="shop-price">$68</span><button class="btn-cart" onclick="addToCart(this,'Citrus Study No. 1','5×7 framed · dried orange on stem',68,'images/citrus-study-1.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/blush-alstroemeria.jpg" alt="Blush Alstroemeria"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Blush Alstroemeria</h3><p>5×7 framed · pressed Peruvian lily, translucent pink</p>
-      <div class="shop-row"><span class="shop-price">$68</span><button class="btn-cart" onclick="addToCart(this,'Blush Alstroemeria','5×7 framed · pressed Peruvian lily',68,'images/blush-alstroemeria.jpg')">Add to cart</button></div></div>
-    </div>
-
-    <div class="shop-card">
-      <div class="shop-img"><img src="images/little-amber-bloom.jpg" alt="Little Amber Bloom"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Little Amber Bloom</h3><p>3×4 framed · miniature pressed flower on stem</p>
-      <div class="shop-row"><span class="shop-price">$42</span><button class="btn-cart" onclick="addToCart(this,'Little Amber Bloom','3×4 framed · miniature pressed flower',42,'images/little-amber-bloom.jpg')">Add to cart</button></div></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Purple Dianthus</h3><p>5×7 original, unframed · pressed on stem with leaves</p>
+      <div class="shop-row"><span class="shop-price">$34</span><button class="btn-cart" onclick="addToCart(this,'Purple Dianthus','5×7 original, unframed · pressed on stem with leaves',34,'images/purple-dianthus.jpg')">Add to cart</button></div></div>
     </div>
 
     <div class="shop-card">
       <div class="shop-img"><img src="images/hydrangea-cluster.jpg" alt="Hydrangea Cluster"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Hydrangea Cluster</h3><p>5×7 framed · four pressed blooms, mauve and blue</p>
-      <div class="shop-row"><span class="shop-price">$70</span><button class="btn-cart" onclick="addToCart(this,'Hydrangea Cluster','5×7 framed · four pressed hydrangea blooms',70,'images/hydrangea-cluster.jpg')">Add to cart</button></div></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Hydrangea Cluster</h3><p>5×7 original, unframed · four pressed blooms, mauve and blue</p>
+      <div class="shop-row"><span class="shop-price">$32</span><button class="btn-cart" onclick="addToCart(this,'Hydrangea Cluster','5×7 original, unframed · four pressed blooms, mauve and blue',32,'images/hydrangea-cluster.jpg')">Add to cart</button></div></div>
     </div>
 
     <div class="shop-card">
-      <div class="shop-img"><img src="images/violet-orchid.jpg" alt="Violet Orchid"></div>
-      <div class="shop-info"><span class="shop-badge">Available</span><h3>Violet Orchid</h3><p>5×7 framed · pressed orchid, purple and gold</p>
-      <div class="shop-row"><span class="shop-price">$74</span><button class="btn-cart" onclick="addToCart(this,'Violet Orchid','5×7 framed · pressed orchid',74,'images/violet-orchid.jpg')">Add to cart</button></div></div>
+      <div class="shop-img"><img src="images/blush-alstroemeria.jpg" alt="Blush Alstroemeria"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Blush Alstroemeria</h3><p>5×7 original, unframed · pressed Peruvian lily, translucent pink</p>
+      <div class="shop-row"><span class="shop-price">$32</span><button class="btn-cart" onclick="addToCart(this,'Blush Alstroemeria','5×7 original, unframed · pressed Peruvian lily, translucent pink',32,'images/blush-alstroemeria.jpg')">Add to cart</button></div></div>
     </div>
 
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/hellebore.jpg" alt="Dried Hellebore"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Dried Hellebore</h3><p>5×7 original, unframed · preserved winter rose, gold tones</p>
+      <div class="shop-row"><span class="shop-price">$30</span><button class="btn-cart" onclick="addToCart(this,'Dried Hellebore','5×7 original, unframed · preserved winter rose, gold tones',30,'images/hellebore.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/citrus-study-1.jpg" alt="Citrus Study No. 1"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Citrus Study No. 1</h3><p>5×7 original, unframed · dried orange on stem</p>
+      <div class="shop-row"><span class="shop-price">$30</span><button class="btn-cart" onclick="addToCart(this,'Citrus Study No. 1','5×7 original, unframed · dried orange on stem',30,'images/citrus-study-1.jpg')">Add to cart</button></div></div>
+    </div>
+
+  </div>
+  </div>
+
+  <div class="shop-group" id="cards">
+  <h3 class="shop-group-title">Cards</h3>
+  <p class="shop-group-sub">Real pressed flowers on cardstock, to send or to keep.</p>
+  <div class="shop-grid">
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/daffodil.jpg" alt="Golden Daffodil"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Golden Daffodil</h3><p>5×7 card · pressed narcissus</p>
+      <div class="shop-row"><span class="shop-price">$12</span><button class="btn-cart" onclick="addToCart(this,'Golden Daffodil','5×7 card · pressed narcissus',12,'images/daffodil.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/chrysanthemum.jpg" alt="Dusty Chrysanthemum"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Dusty Chrysanthemum</h3><p>5×7 card · pressed daisy, warm rose-brown</p>
+      <div class="shop-row"><span class="shop-price">$12</span><button class="btn-cart" onclick="addToCart(this,'Dusty Chrysanthemum','5×7 card · pressed daisy, warm rose-brown',12,'images/chrysanthemum.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/violet-zinnia.jpg" alt="Violet Zinnia"></div>
+      <div class="shop-info"><span class="shop-badge sold">Sold Out</span><h3>Violet Zinnia</h3><p>5×7 card · pressed zinnia, deep purple</p>
+      <div class="shop-row"><span class="shop-price">$12</span><button class="btn-cart" disabled>Sold out</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/celosia-plume.jpg" alt="Celosia Plume"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Celosia Plume</h3><p>4×6 card · dried cockscomb, vivid magenta</p>
+      <div class="shop-row"><span class="shop-price">$10</span><button class="btn-cart" onclick="addToCart(this,'Celosia Plume','4×6 card · dried cockscomb, vivid magenta',10,'images/celosia-plume.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/buttercup.jpg" alt="Tiny Buttercup"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Tiny Buttercup</h3><p>3×4 card · miniature pressed ranunculus</p>
+      <div class="shop-row"><span class="shop-price">$10</span><button class="btn-cart" onclick="addToCart(this,'Tiny Buttercup','3×4 card · miniature pressed ranunculus',10,'images/buttercup.jpg')">Add to cart</button></div></div>
+    </div>
+
+    <div class="shop-card">
+      <div class="shop-img"><img src="images/little-amber-bloom.jpg" alt="Little Amber Bloom"></div>
+      <div class="shop-info"><span class="shop-badge">Available</span><h3>Little Amber Bloom</h3><p>3×4 card · miniature pressed flower on stem</p>
+      <div class="shop-row"><span class="shop-price">$10</span><button class="btn-cart" onclick="addToCart(this,'Little Amber Bloom','3×4 card · miniature pressed flower on stem',10,'images/little-amber-bloom.jpg')">Add to cart</button></div></div>
+    </div>
+
+  </div>
   </div>
 </section>
 
